@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>REG | ผลการลงทะเบียน</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>REG</h1>
+        <p>ระบบทะเบียนนักศึกษามหาวิทยาลัยแม่โจ้</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="index.html">หน้าหลัก</a>
+        <a href="grades.html">คะแนนเก็บ</a>
+        <a href="index.html" onclick="history.back(); return false;">ย้อนกลับ</a>
+    </nav>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- PAGE TITLE -->
+        <section class="registration-header">
+            <p>ระบบทะเบียน</p>
+            <h2>ผลการลงทะเบียน</h2>
+            <p>ตรวจสอบรายวิชาที่ลงทะเบียนในภาคการศึกษา</p>
+        </section>
+
+        <!-- SEMESTER SELECT -->
+        <section class="registration-filter">
+
+            <div class="filter-group">
+                <label for="academic-year">ปีการศึกษา</label>
+
+                <select id="academic-year">
+                    <option value="2569">2569</option>
+                    <option value="2568">2568</option>
+                    <option value="2567">2567</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>ภาคเรียน</label>
+
+                <div class="semester-buttons">
+                    <button class="semester-btn active">1</button>
+                    <button class="semester-btn">2</button>
+                    <button class="semester-btn">3</button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- REGISTRATION SUMMARY -->
+        <section class="registration-summary">
+
+            <article class="registration-card">
+                <span>📚</span>
+                <div>
+                    <h3>18 วิชา</h3>
+                    <p>จำนวนรายวิชาทั้งหมด</p>
+                </div>
+            </article>
+
+            <article class="registration-card">
+                <span>📖</span>
+                <div>
+                    <h3>54 หน่วยกิต</h3>
+                    <p>หน่วยกิตรวม</p>
+                </div>
+            </article>
+
+            <article class="registration-card">
+                <span>✓</span>
+                <div>
+                    <h3>เรียบร้อย</h3>
+                    <p>สถานะการลงทะเบียน</p>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- COURSE LIST -->
+        <section class="registered-courses">
+
+            <div class="section-title">
+                <h2>รายวิชาที่ลงทะเบียน</h2>
+                <span>ภาคเรียนที่ 1 / 2569</span>
+            </div>
+
+            <!-- COURSE 1 -->
+            <article class="course-card">
+
+                <div class="course-info">
+                    <h3>10301211</h3>
+                    <p>Mathematics for Computer Science</p>
+                </div>
+
+                <div class="course-credit">
+                    <span>3</span>
+                    <p>หน่วยกิต</p>
+                </div>
+
+                <div class="course-status">
+                    <span>✓</span>
+                    <p>ลงทะเบียนแล้ว</p>
+                </div>
+
+            </article>
+
+            <!-- COURSE 2 -->
+            <article class="course-card">
+
+                <div class="course-info">
+                    <h3>10301222  </h3>
+                    <p>Data Structure and Algorithm</p>
+                </div>
+
+                <div class="course-credit">
+                    <span>3</span>
+                    <p>หน่วยกิต</p>
+                </div>
+
+                <div class="course-status">
+                    <span>✓</span>
+                    <p>ลงทะเบียนแล้ว</p>
+                </div>
+
+            </article>
+
+            <!-- COURSE 3 -->
+            <article class="course-card">
+
+                <div class="course-info">
+                    <h3>10301223</h3>
+                    <p>Structure Relational Database</p>
+                </div>
+
+                <div class="course-credit">
+                    <span>3</span>
+                    <p>หน่วยกิต</p>
+                </div>
+
+                <div class="course-status">
+                    <span>✓</span>
+                    <p>ลงทะเบียนแล้ว</p>
+                </div>
+
+            </article>
+
+            <!-- COURSE 5 -->
+            <article class="course-card">
+
+                <div class="course-info">
+                    <h3>10301225</h3>
+                    <p>Software Engineering</p>
+                </div>
+
+                <div class="course-credit">
+                    <span>3</span>
+                    <p>หน่วยกิต</p>
+                </div>
+
+                <div class="course-status">
+                    <span>✓</span>
+                    <p>ลงทะเบียนแล้ว</p>
+                </div>
+
+            </article>
+
+            <!-- COURSE 6 -->
+            <article class="course-card">
+
+                <div class="course-info">
+                    <h3>10301231</h3>
+                    <p>Web Technology</p>
+                </div>
+
+                <div class="course-credit">
+                    <span>3</span>
+                    <p>หน่วยกิต</p>
+                </div>
+
+                <div class="course-status">
+                    <span>✓</span>
+                    <p>ลงทะเบียนแล้ว</p>
+                </div>
+
+            </article>
+                        <!-- COURSE 4 -->
+            <article class="course-card">
+
+                <div class="course-info">
+                    <h3>10700313 </h3>
+                    <p>English for Science and Innovation</p>
+                </div>
+
+                <div class="course-credit">
+                    <span>3</span>
+                    <p>หน่วยกิต</p>
+                </div>
+
+                <div class="course-status">
+                    <span>✓</span>
+                    <p>ลงทะเบียนแล้ว</p>
+                </div>
+
+            </article>
+
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>ระบบทะเบียนนักศึกษามหาวิทยาลัยแม่โจ้</p>
+    </footer>
+
+</body>
+
+</html>

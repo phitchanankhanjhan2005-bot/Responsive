@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>REG | ตารางเรียน</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>REG</h1>
+        <p>ระบบทะเบียนนักศึกษามหาวิทยาลัยแม่โจ้</p>
+    </header>
+
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="index.html">หน้าหลัก</a>
+        <a href="schedule.html">ตารางเรียน</a>
+        <a href="exam.html">ตารางสอบ</a>
+        <a href="index.html" onclick="history.back(); return false;">ย้อนกลับ</a>
+    </nav>
+
+
+    <!-- MAIN -->
+    <main class="schedule-page">
+
+        <!-- STUDENT INFORMATION -->
+        <section class="student-info-card">
+
+            <div>
+                <p class="student-id">
+                    6804101362 : นางสาวพิชชานันท์ ขันจันทร์
+                </p>
+
+                <h2>ตารางเรียน </h2>
+            </div>
+
+            <div class="student-details">
+
+                <div>
+                    <span>ชื่อ</span>
+                    <strong>พิชชานันท์ ขันจันทร์</strong>
+                </div>
+
+                <div>
+                    <span>สถานภาพ</span>
+                    <strong>กำลังศึกษา</strong>
+                </div>
+
+                <div>
+                    <span>คณะ</span>
+                    <strong>วิทยาศาสตร์</strong>
+                </div>
+
+                <div>
+                    <span>หลักสูตร</span>
+                    <strong>
+                        วิทยาศาสตรบัณฑิต สาขาวิชาวิทยาการคอมพิวเตอร์
+                    </strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SEMESTER -->
+        <section class="schedule-filter">
+
+            <div class="filter-box">
+                <label for="year">ปีการศึกษา</label>
+
+                <select id="year">
+                    <option selected>2569</option>
+                    <option>2568</option>
+                    <option>2567</option>
+                </select>
+            </div>
+
+            <div class="filter-box">
+                <label for="semester">ภาคเรียน</label>
+
+                <select id="semester">
+                    <option selected>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                </select>
+            </div>
+
+            <div class="week-info">
+                <span>📅 สัปดาห์</span>
+                <strong>10/8/2569 - 16/8/2569</strong>
+            </div>
+
+        </section>
+
+
+        <!-- WEEKLY SCHEDULE -->
+        <section class="schedule-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">WEEKLY SCHEDULE</p>
+                    <h2>📅 ตารางเรียน</h2>
+                </div>
+
+                <span class="semester-badge">
+                    ภาคเรียนที่ 1 / 2569
+                </span>
+            </div>
+
+
+            <div class="table-wrapper">
+
+                <table class="class-schedule">
+
+                    <thead>
+                        <tr>
+                            <th class="time-column">Day / Time</th>
+                            <th>08:00-09:00</th>
+                            <th>09:00-10:00</th>
+                            <th>10:00-11:00</th>
+                            <th>11:00-12:00</th>
+                            <th>12:00-13:00</th>
+                            <th>13:00-14:00</th>
+                            <th>14:00-15:00</th>
+                            <th>15:00-16:00</th>
+                            <th>16:00-17:00</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <!-- MONDAY -->
+                        <tr>
+                            <th class="day">จันทร์</th>
+
+                            <td></td>
+                            <td></td>
+
+                            <td colspan="2" class="subject">
+                                <a href="#">10301231</a>
+                                <strong>เว็บเทคโนโลยี</strong>
+                                <small>Web Technology</small>
+                                <small>กลุ่ม 1 · Lab คอม 3-4 · 105</small>
+                            </td>
+
+                            <td></td>
+
+                            <td colspan="2" class="subject">
+                                <a href="#">10301225</a>
+                                <strong>วิศวกรรมซอฟต์แวร์</strong>
+                                <small>Software Engineering</small>
+                                <small>กลุ่ม 1 · Lab คอม 3-4 · 105</small>
+                            </td>
+
+                            <td></td>
+                            <td></td>
+                        </tr>
+
+
+                        <!-- TUESDAY -->
+                        <tr>
+                            <th class="day">อังคาร</th>
+
+                            <td></td>
+
+                            <td class="subject">
+                                <a href="#">10301211</a>
+                                <strong>คณิตศาสตร์สำหรับวิทยาการคอมพิวเตอร์</strong>
+                                <small>กลุ่ม 1 · ห้อง 3203 141</small>
+                            </td>
+
+                            <td colspan="2" class="subject">
+                                <a href="#">10700313</a>
+                                <strong>ภาษาอังกฤษเชิงวิทยาศาสตร์และนวัตกรรม</strong>
+                                <small>English for Science and Innovation</small>
+                                <small>กลุ่ม 2 · ห้อง 80-501 147</small>
+                            </td>
+
+                            <td></td>
+
+                            <td colspan="2" class="subject">
+                                <a href="#">10301223</a>
+                                <strong>ฐานข้อมูลโครงสร้างเชิงสัมพันธ์</strong>
+                                <small>Structure Relational Database</small>
+                                <small>กลุ่ม 1 · Lab คอม 3-4 · 105</small>
+                            </td>
+
+                            <td colspan="2" class="subject">
+                                <a href="#">10301222</a>
+                                <strong>โครงสร้างข้อมูลและอัลกอริทึม</strong>
+                                <small>Data Structure and Algorithm</small>
+                                <small>กลุ่ม 1 · Lab คอม 3-4 · 105</small>
+                            </td>
+                        </tr>
+
+
+                        <!-- WEDNESDAY -->
+                        <tr>
+                            <th class="day">พุธ</th>
+
+                            <td></td>
+                            <td></td>
+
+                            <td colspan="2" class="subject">
+                                <a href="#">10301222</a>
+                                <strong>โครงสร้างข้อมูลและอัลกอริทึม</strong>
+                                <small>Data Structure and Algorithm</small>
+                                <small>กลุ่ม 1 · ห้อง 3203 141</small>
+                            </td>
+
+                            <td></td>
+
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+
+
+                        <!-- THURSDAY -->
+                        <tr>
+                            <th class="day">พฤหัสบดี</th>
+
+                            <td></td>
+                            <td></td>
+
+                            <td colspan="2" class="subject">
+                                <a href="#">10301223</a>
+                                <strong>ฐานข้อมูลโครงสร้างเชิงสัมพันธ์</strong>
+                                <small>Structure Relational Database</small>
+                                <small>กลุ่ม 1 · Lab คอม 3-4 · 105</small>
+                            </td>
+
+                            <td></td>
+
+                            <td colspan="2" class="subject">
+                                <a href="#">10301231</a>
+                                <strong>เว็บเทคโนโลยี</strong>
+                                <small>Web Technology</small>
+                                <small>กลุ่ม 1 · Lab คอม 3-4 · 105</small>
+                            </td>
+
+                            <td></td>
+                            <td></td>
+                        </tr>
+
+
+                        <!-- FRIDAY -->
+                        <tr>
+                            <th class="day">ศุกร์</th>
+
+                            <td></td>
+
+                            <td class="subject">
+                                <a href="#">10301211</a>
+                                <strong>คณิตศาสตร์สำหรับวิทยาการคอมพิวเตอร์</strong>
+                                <small>กลุ่ม 1 · ห้อง 3203 141</small>
+                            </td>
+
+                            <td colspan="2" class="subject">
+                                <a href="#">10700313</a>
+                                <strong>ภาษาอังกฤษเชิงวิทยาศาสตร์และนวัตกรรม</strong>
+                                <small>English for Science and Innovation</small>
+                                <small>กลุ่ม 2 · ห้อง 80-501 147</small>
+                            </td>
+
+                            <td></td>
+
+                            <td colspan="3" class="subject">
+                                <a href="#">10301225</a>
+                                <strong>วิศวกรรมซอฟต์แวร์</strong>
+                                <small>Software Engineering</small>
+                                <small>กลุ่ม 1 · Lab คอม 3-4 · 105</small>
+                            </td>
+
+                            <td></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p class="table-note">
+                * ข้อมูลในตารางประกอบด้วย รหัสวิชา จำนวนหน่วยกิต กลุ่ม และห้องเรียน
+            </p>
+
+        </section>
+
+
+        <!-- HOLIDAY -->
+        <section class="holiday-card">
+
+            <div class="holiday-icon">
+                📌
+            </div>
+
+            <div>
+                <p class="section-label">HOLIDAY</p>
+
+                <h2>วันหยุดราชการ</h2>
+
+                <p>
+                    <strong>12 สิงหาคม 2569</strong>
+                    — วันแม่แห่งชาติ
+                </p>
+
+                <small>
+                    ไม่มีการเรียนการสอนในวันหยุดราชการ
+                </small>
+            </div>
+
+        </section>
